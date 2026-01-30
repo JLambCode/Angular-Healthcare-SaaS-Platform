@@ -1,4 +1,4 @@
-# 🚀 Quick Reference Card
+# Quick Reference Card
 
 ## Healthcare Orthotics & Prosthetics Management System
 
@@ -79,7 +79,7 @@ fhir-service/
 - **FHIR**: Node.js 20+, Express, TypeScript, fhir-kit-client
 
 ### Current Status
-✅ Phase 1: Project Setup - COMPLETE
+Phase 1: Project Setup - COMPLETE
 - All services configured
 - Dependencies installed
 - Build verified
